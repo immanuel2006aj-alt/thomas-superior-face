@@ -19,12 +19,6 @@
       "react-app"
     ]
   },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_main"
-    ],
     "development": [
       "last 1 chrome version",
       "last 1 firefox version",
