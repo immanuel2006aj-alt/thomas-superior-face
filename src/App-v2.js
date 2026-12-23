@@ -2,8 +2,8 @@ import React, { useEffect, useState } from 'react';
 import { createClient } from '@supabase/supabase-js';
 
 // Replace with your actual project credentials
-const SUPABASE_URL = 'YOUR_SUPABASE_URL';
-const SUPABASE_ANON_KEY = 'YOUR_SUPABASE_ANON_KEY';
+const SUPABASE_URL = 'https://czbmsjrrvcthdhvkhdti.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_f2Qiozd3JUG8E7nOwwWz7g_wj6_Kgrr';
 const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
 // Custom SVG Icons
