@@ -24,7 +24,7 @@
     "production": [
       ">0.2%",
       "not dead",
-      "not op 1"
+      "not op_mini all"
     ],
     "development": [
       "last 1 chrome version",
